@@ -5,5 +5,5 @@ import com.zandatsu.catsgram.model.Post;
 import java.util.List;
 
 public interface FollowDao {
-    List<Post> gelFollowFeed(String userId, int max);
+    List<Post> getFollowFeed(String userId, int max);
 }
